@@ -1,19 +1,33 @@
 /*
  * ------------------------------------------------------------
  * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
  * ------------------------------------------------------------
  */
 {
   "sections": {
-    "purelane_hero": {"type": "purelane-hero", "settings": {}},
+    "purelane_hero": {"type": "purelane-hero", "settings": {"cta_url": "/collections/all", "secondary_url": "#shop"}},
     "purelane_products": {"type": "purelane-product-grid", "settings": {"collection": "purelane-assignment-products-1", "products_to_show": 8}},
-    "purelane_combos": {"type": "purelane-combos", "settings": {}},
-    "purelane_bundles": {"type": "purelane-bundles", "settings": {}},
+    "purelane_combos": {
+      "type": "purelane-combos",
+      "settings": {},
+      "blocks": {
+        "combo_kitchen": {"type": "combo", "settings": {"title": "Kitchen essentials", "products": ["dish-wash-liquid", "multi-surface-cleaner", "bathroom-cleaner"]}},
+        "combo_laundry": {"type": "combo", "settings": {"title": "Laundry reset", "products": ["laundry-liquid", "fabric-softener", "hand-wash"]}},
+        "combo_home": {"type": "combo", "settings": {"title": "Whole home", "products": ["dish-wash-liquid", "laundry-liquid", "multi-surface-cleaner"]}}
+      },
+      "block_order": ["combo_kitchen", "combo_laundry", "combo_home"]
+    },
+    "purelane_bundles": {
+      "type": "purelane-bundles",
+      "settings": {},
+      "blocks": {
+        "bundle_starter": {"type": "tier", "settings": {"tag": "Starter", "quantity": 2, "products": ["dish-wash-liquid", "multi-surface-cleaner"], "price": "₹349", "compare": "₹598", "unit_note": "Flat ₹174 per product", "features": "Pick any two products|Free shipping across India"}},
+        "bundle_popular": {"type": "tier", "settings": {"tag": "Most popular", "quantity": 3, "products": ["dish-wash-liquid", "laundry-liquid", "multi-surface-cleaner"], "price": "₹499", "compare": "₹897", "featured": true}},
+        "bundle_home": {"type": "tier", "settings": {"tag": "Whole home", "quantity": 5, "products": ["dish-wash-liquid", "laundry-liquid", "bathroom-cleaner", "fabric-softener", "hand-wash"], "price": "₹799", "compare": "₹1495", "unit_note": "Flat ₹160 per product", "features": "Pick any five products|Every room in one order|Free shipping across India"}}
+      },
+      "block_order": ["bundle_starter", "bundle_popular", "bundle_home"]
+    },
     "purelane_reviews": {"type": "purelane-reviews", "settings": {}}
   },
-  "order": ["purelane_hero","purelane_products","purelane_combos","purelane_bundles","purelane_reviews"]
+  "order": ["purelane_hero", "purelane_products", "purelane_combos", "purelane_bundles", "purelane_reviews"]
 }
